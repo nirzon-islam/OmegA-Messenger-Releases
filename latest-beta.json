@@ -1,0 +1,10 @@
+{
+  "channel": "beta",
+  "versionName": "0.1.0-beta.304",
+  "versionCode": 1797832807,
+  "notes": "OOMEGA_VERSION_CODE: 1797832807\n\nAutomated OmegA Messenger beta build.\n",
+  "apkUrl": "https://github.com/nirzon-islam/OmegA-Messenger-Releases/releases/download/beta-0.1.0-beta.304/omega-messenger-beta.apk",
+  "publishedAtMillis": 1797832917000,
+  "tagName": "beta-0.1.0-beta.304",
+  "releaseUrl": "https://github.com/nirzon-islam/OmegA-Messenger-Releases/releases/tag/beta-0.1.0-beta.304"
+}
